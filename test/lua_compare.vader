@@ -1,0 +1,14 @@
+Include: include/setup.vader
+
+Given lua (Lua equality and inequality operators):
+  if value~=nil then
+  if longer==nil then
+
+Execute (Align comparison operators):
+  %EasyAlign=
+
+Expect:
+  if value  ~= nil then
+  if longer == nil then
+
+Include: include/teardown.vader
